@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "585813176905",
+    "project_id": "notifyloyalty-93fc8",
+    "storage_bucket": "notifyloyalty-93fc8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585813176905:android:dc50fc28d4e8f3ad34c598",
+        "android_client_info": {
+          "package_name": "com.notifyloyalty"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUmneN0TMDCIMl5xSEl8hzxQscmwoZlfs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
